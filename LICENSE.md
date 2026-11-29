@@ -10,7 +10,7 @@ En installant ou en utilisant le Logiciel, tu acceptes les conditions ci-dessous
 
 L'Auteur t'accorde, gratuitement, un droit **personnel, non exclusif, non transférable et révocable** d'installer et d'utiliser le Logiciel sur tes propres appareils, **pour un usage privé et non commercial**.
 
-Tu peux partager librement **le lien de la page officielle de téléchargement** : <https://github.com/4xpi/start-releases>.
+Tu peux partager librement **le lien de la page officielle de téléchargement** : <https://github.com/4xpi/start>.
 
 ## 2. Ce qui est interdit
 
