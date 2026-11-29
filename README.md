@@ -6,7 +6,7 @@
 
 **Un lecteur de musique léger pour Windows : paroles synchronisées, transitions façon DJ, import de tes playlists.**
 
-[**⬇ Télécharger la dernière version**](https://github.com/4xpi/start-releases/releases/latest)
+[**⬇ Télécharger la dernière version**](https://github.com/4xpi/start/releases/latest)
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0E0E10?style=flat-square)
 ![64 bits](https://img.shields.io/badge/64%20bits-x64-0E0E10?style=flat-square)
@@ -38,7 +38,7 @@
 
 ## Installation
 
-1. Ouvre la page [**Dernière version**](https://github.com/4xpi/start-releases/releases/latest).
+1. Ouvre la page [**Dernière version**](https://github.com/4xpi/start/releases/latest).
 2. Dans **Assets**, télécharge le fichier **`Start_x.x.x_x64-setup.exe`**.
 3. Lance-le et suis l'installation. Aucun droit administrateur n'est nécessaire : Start s'installe pour ton compte Windows uniquement.
 4. Au premier lancement, Start télécharge deux petits outils dont il a besoin pour lire la musique (voir [Comment ça marche](#comment-ça-marche)). Ça prend quelques secondes, une seule fois.
